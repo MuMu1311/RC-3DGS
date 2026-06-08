@@ -1,0 +1,63 @@
+# Git
+.git/
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.crt
+*token*
+*secret*
+*password*
+
+# Logs and caches
+logs/
+log/
+cache/
+tmp/
+temp/
+__pycache__/
+node_modules/
+
+# Raw images
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.dng
+*.raw
+*.exr
+
+# Video
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Models and scan data
+*.ply
+*.obj
+*.fbx
+*.glb
+*.gltf
+*.usd
+*.usdz
+*.rsproj
+*.rcproj
+*.e57
+*.las
+*.laz
+
+# Training files
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# System files
+.DS_Store
+Thumbs.db
